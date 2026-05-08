@@ -9,12 +9,14 @@ venv/
 .env/
 .venv/
 
-# 模型文件
+# 模型文件 & checkpoint 目录
+checkpoints/
 *.pt
 *.pth
 
-# 数据集
-data/
+# 数据集文件（不屏蔽 data/ 下的 Python 源码）
+data/*.txt
+data/*.tsv
 
 # 日志 & 临时文件
 *.log
@@ -27,11 +29,16 @@ data/
 .DS_Store
 Thumbs.db
 
-# VSCode
-.vscode/
 
 # Streamlit 缓存
 .streamlit/
 
 # 其他
 *.csv
+
+# IDE
+.vscode/
+.idea/
+
+# 输出
+outputs/
